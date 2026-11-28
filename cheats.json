@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cheat_invincible",
+    "title": "Invincibility (5 Minutes)",
+    "category": "player",
+    "effect": "Become immune to bullets, explosions, and fall damage for 5 minutes.",
+    "ps5": ["RIGHT", "X", "RIGHT", "LEFT", "RIGHT", "R1", "RIGHT", "LEFT", "X", "TRIANGLE"],
+    "xbox": ["RIGHT", "A", "RIGHT", "LEFT", "RIGHT", "RB", "RIGHT", "LEFT", "A", "Y"],
+    "phone": "1-999-724-654-5537"
+  },
+  {
+    "id": "cheat_max_health",
+    "title": "Max Health & Armor",
+    "category": "player",
+    "effect": "Instantly refills health, armor, and repairs your current vehicle.",
+    "ps5": ["CIRCLE", "L1", "TRIANGLE", "R2", "X", "SQUARE", "CIRCLE", "RIGHT", "SQUARE", "L1", "L1", "L1"],
+    "xbox": ["B", "LB", "Y", "RT", "A", "X", "B", "RIGHT", "X", "LB", "LB", "LB"],
+    "phone": "1-999-887-853"
+  },
+  {
+    "id": "cheat_lower_wanted",
+    "title": "Lower Wanted Level",
+    "category": "player",
+    "effect": "Removes one star from your current wanted level.",
+    "ps5": ["R1", "R1", "CIRCLE", "R2", "RIGHT", "LEFT", "RIGHT", "LEFT", "RIGHT", "LEFT"],
+    "xbox": ["RB", "RB", "B", "RT", "RIGHT", "LEFT", "RIGHT", "LEFT", "RIGHT", "LEFT"],
+    "phone": "1-999-529-93787"
+  },
+  {
+    "id": "cheat_weapons",
+    "title": "Give All Weapons & Ammo",
+    "category": "weapons",
+    "effect": "Equips a full arsenal with extra ammo.",
+    "ps5": ["TRIANGLE", "R2", "LEFT", "L1", "X", "RIGHT", "TRIANGLE", "DOWN", "SQUARE", "L1", "L1", "L1"],
+    "xbox": ["Y", "RT", "LEFT", "LB", "A", "RIGHT", "Y", "DOWN", "X", "LB", "LB", "LB"],
+    "phone": "1-999-866-587"
+  },
+  {
+    "id": "cheat_supercar",
+    "title": "Spawn Vice Sports Car",
+    "category": "vehicles",
+    "effect": "Spawns a high-speed coupe directly in front of your character.",
+    "ps5": ["R1", "CIRCLE", "R2", "RIGHT", "L1", "L2", "X", "X", "SQUARE", "R1"],
+    "xbox": ["RB", "B", "RT", "RIGHT", "LB", "LT", "A", "A", "X", "RB"],
+    "phone": "1-999-266-38"
+  },
+  {
+    "id": "cheat_heli",
+    "title": "Spawn Attack Helicopter",
+    "category": "vehicles",
+    "effect": "Spawns an armed helicopter nearby (requires open space).",
+    "ps5": ["CIRCLE", "CIRCLE", "L1", "CIRCLE", "CIRCLE", "CIRCLE", "L1", "L2", "R1", "TRIANGLE", "CIRCLE", "TRIANGLE"],
+    "xbox": ["B", "B", "LB", "B", "B", "B", "LB", "LT", "RB", "Y", "B", "Y"],
+    "phone": "1-999-289-9633"
+  },
+  {
+    "id": "cheat_weather",
+    "title": "Cycle Weather",
+    "category": "world",
+    "effect": "Switches between sunny, tropical storm, neon fog, and clear skies.",
+    "ps5": ["R2", "X", "L1", "L1", "L2", "L2", "L2", "SQUARE"],
+    "xbox": ["RT", "A", "LB", "LB", "LT", "LT", "LT", "X"],
+    "phone": "1-999-625-348-7246"
+  }
+]

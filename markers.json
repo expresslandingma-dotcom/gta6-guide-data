@@ -1,0 +1,72 @@
+[
+  {
+    "id": "stunt_01",
+    "title": "Ocean Beach Pier Jump",
+    "category": "stunt_jump",
+    "region": "Vice Beach",
+    "description": "Launch off the wooden ramp near the south pier across the canal.",
+    "tip": "Use a sports bike or supercar and aim slightly left on landing.",
+    "lat": 32.0,
+    "lng": 74.0
+  },
+  {
+    "id": "safe_01",
+    "title": "Starfish Motel Suite",
+    "category": "safehouse",
+    "region": "Vice City",
+    "description": "Early-game safehouse with a 2-car garage and wardrobe access.",
+    "tip": "Unlocked automatically after completing the opening story mission.",
+    "lat": 48.0,
+    "lng": 55.0
+  },
+  {
+    "id": "coll_01",
+    "title": "Hidden Flamingo #01",
+    "category": "collectible",
+    "region": "Leonida Keys",
+    "description": "Tucked behind the abandoned lighthouse overlooking the reef.",
+    "tip": "Approach by boat or jet ski at low tide for easy access.",
+    "lat": 14.0,
+    "lng": 44.0
+  },
+  {
+    "id": "coll_02",
+    "title": "Hidden Flamingo #02",
+    "category": "collectible",
+    "region": "Grassrivers",
+    "description": "Resting on top of a rusted airboat dock deep in the marsh.",
+    "tip": "Watch out for gators near the water edge.",
+    "lat": 54.0,
+    "lng": 25.0
+  },
+  {
+    "id": "shop_01",
+    "title": "Pawn & Gun Outfitters",
+    "category": "shop",
+    "region": "Downtown Vice",
+    "description": "Weapons, body armor, and tactical attachments.",
+    "tip": "Check back after major heist chapters for newly stocked gear.",
+    "lat": 58.0,
+    "lng": 60.0
+  },
+  {
+    "id": "land_01",
+    "title": "Vice City International Airport",
+    "category": "landmark",
+    "region": "South Vice",
+    "description": "Main commercial airport with private hangars and runway jumps.",
+    "tip": "Entering the restricted tarmac triggers an immediate wanted level.",
+    "lat": 28.0,
+    "lng": 38.0
+  },
+  {
+    "id": "act_01",
+    "title": "Midnight Street Circuit",
+    "category": "activity",
+    "region": "Port Gellhorn",
+    "description": "High-stakes underground street race available after dark.",
+    "tip": "Install turbo and drift tires before entering the finals.",
+    "lat": 66.0,
+    "lng": 42.0
+  }
+]

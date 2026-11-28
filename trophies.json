@@ -1,0 +1,72 @@
+[
+  {
+    "id": "tr_01",
+    "title": "King of Leonida",
+    "grade": "platinum",
+    "gamerscore": 100,
+    "description": "Unlock all other trophies in Vice City and Leonida.",
+    "guide": "Complete 100% of story missions, collectibles, stunt jumps, and miscellaneous challenges.",
+    "missable": false,
+    "secret": false
+  },
+  {
+    "id": "tr_02",
+    "title": "Partners in Crime",
+    "grade": "gold",
+    "gamerscore": 80,
+    "description": "Complete the main story campaign.",
+    "guide": "Finish all main story chapters with Lucia and Jason. Unlocks automatically during the final credits.",
+    "missable": false,
+    "secret": false
+  },
+  {
+    "id": "tr_03",
+    "title": "Solid Gold Legend",
+    "grade": "gold",
+    "gamerscore": 70,
+    "description": "Earn Gold Medals across 50 story missions.",
+    "guide": "Replay shorter Chapter 1 and Chapter 2 missions from the pause menu to stack easy Gold Medals.",
+    "missable": false,
+    "secret": false
+  },
+  {
+    "id": "tr_04",
+    "title": "Flamingo Collector",
+    "grade": "silver",
+    "gamerscore": 40,
+    "description": "Discover and collect all Hidden Flamingos across Leonida.",
+    "guide": "Use the Interactive Map tab and filter by Collectibles to track every location.",
+    "missable": false,
+    "secret": false
+  },
+  {
+    "id": "tr_05",
+    "title": "No Witnesses",
+    "grade": "silver",
+    "gamerscore": 35,
+    "description": "Complete the Neon Harbor Heist without triggering a single alarm.",
+    "guide": "Equip a suppressed pistol before starting Chapter 2 and disable the deck guards quietly.",
+    "missable": true,
+    "secret": false
+  },
+  {
+    "id": "tr_06",
+    "title": "Airborne in Vice",
+    "grade": "bronze",
+    "gamerscore": 20,
+    "description": "Successfully land 25 Stunt Jumps.",
+    "guide": "Use a fast motorcycle or sports car and check the Stunt Jumps category on the Map tab.",
+    "missable": false,
+    "secret": false
+  },
+  {
+    "id": "tr_07",
+    "title": "Keys to the City",
+    "grade": "bronze",
+    "gamerscore": 15,
+    "description": "Purchase your first safehouse property in Leonida Keys.",
+    "guide": "Save at least $50,000 from early heists and visit the real estate listing south of Vice Beach.",
+    "missable": false,
+    "secret": true
+  }
+]

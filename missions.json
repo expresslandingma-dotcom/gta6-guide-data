@@ -1,0 +1,104 @@
+[
+  {
+    "id": "m_01",
+    "number": 1,
+    "chapter": "Chapter 1: Leonida Nights",
+    "title": "Out of the Cage",
+    "protagonist": "Lucia",
+    "difficulty": "Easy",
+    "estimatedTime": "12 min",
+    "reward": "$1,500 + Starfish Motel Safehouse",
+    "summary": "Reunite with Jason outside the Leonida Department of Corrections and shake off an unexpected tail on the way back to Vice City.",
+    "steps": [
+      "Follow the roadside marker to meet Jason in the parked muscle car.",
+      "Drive east along the highway toward Vice City while keeping below top speed near patrol units.",
+      "When the chase begins near the toll bridge, take the side alley underpass to break line of sight.",
+      "Park inside the Starfish Motel garage to complete the mission and unlock your first safehouse."
+    ],
+    "goldObjectives": [
+      { "id": "m_01_g1", "text": "Finish the mission in under 10 minutes" },
+      { "id": "m_01_g2", "text": "Escape the pursuit without damaging the car below 80%" },
+      { "id": "m_01_g3", "text": "Reach top speed on the Vice Causeway" }
+    ],
+    "tips": [
+      "Use the side alley right after the second billboard to lose the cops quickly.",
+      "Your wardrobe and vehicle storage unlock immediately after this mission."
+    ]
+  },
+  {
+    "id": "m_02",
+    "number": 2,
+    "chapter": "Chapter 1: Leonida Nights",
+    "title": "Quick Cash at the Corner",
+    "protagonist": "Lucia & Jason",
+    "difficulty": "Easy",
+    "estimatedTime": "15 min",
+    "reward": "$4,200 + Pistol Upgrade",
+    "summary": "Pull off a fast smash-and-grab at a local convenience store on the outskirts of Port Gellhorn before backup arrives.",
+    "steps": [
+      "Scout the back entrance and disable the security camera mounted above the dumpster.",
+      "Switch to Lucia to hold the front counter while Jason empties the register and back safe.",
+      "Exit through the rear alley and take the dirt road behind the strip mall.",
+      "Lose the 2-star wanted level and return to the motel."
+    ],
+    "goldObjectives": [
+      { "id": "m_02_g1", "text": "Disable the camera before entering the store" },
+      { "id": "m_02_g2", "text": "Clear the register and safe in under 60 seconds" },
+      { "id": "m_02_g3", "text": "Complete without firing a single shot" }
+    ],
+    "tips": [
+      "Intimidating the clerk without shooting keeps your wanted level at 2 stars instead of 3."
+    ]
+  },
+  {
+    "id": "m_03",
+    "number": 3,
+    "chapter": "Chapter 2: Vice Heat",
+    "title": "Neon Harbor Heist",
+    "protagonist": "Lucia & Jason",
+    "difficulty": "Medium",
+    "estimatedTime": "25 min",
+    "reward": "$45,000 + High-Speed Boat",
+    "summary": "Infiltrate a private yacht party near Vice Beach Marina to intercept a ledger before rival smugglers leave port.",
+    "steps": [
+      "Approach the marina dock at night using the stealth dinghy provided by your contact.",
+      "Board from the starboard ladder and quietly neutralize the two deck guards.",
+      "Switch to Jason on the overlook rooftop to provide sniper cover if alarms trigger.",
+      "Grab the ledger from the captain's safe and escape on the docked speedboat through the canal."
+    ],
+    "goldObjectives": [
+      { "id": "m_03_g1", "text": "Reach the captain's cabin completely undetected" },
+      { "id": "m_03_g2", "text": "Score 5 headshots with the suppressed pistol" },
+      { "id": "m_03_g3", "text": "Escape the harbor without taking hull damage" }
+    ],
+    "tips": [
+      "Buy a suppressor at Pawn & Gun Outfitters before starting this chapter.",
+      "Hug the left bridge pillars during the boat escape to block helicopter fire."
+    ]
+  },
+  {
+    "id": "m_04",
+    "number": 4,
+    "chapter": "Chapter 2: Vice Heat",
+    "title": "Swamp Run",
+    "protagonist": "Jason",
+    "difficulty": "Hard",
+    "estimatedTime": "20 min",
+    "reward": "$18,500 + Custom Airboat",
+    "summary": "Recover stolen supply crates deep inside the Grassrivers wetlands while fending off rival airboat patrols.",
+    "steps": [
+      "Meet the contact at the Grassrivers outpost and board the rigged airboat.",
+      "Follow the flare markers across the marsh to locate all three submerged drop crates.",
+      "Fend off two waves of rival ambush boats using the mounted SMG.",
+      "Deliver the cargo to the hidden boathouse before dawn."
+    ],
+    "goldObjectives": [
+      { "id": "m_04_g1", "text": "Retrieve all 3 crates without falling into the water" },
+      { "id": "m_04_g2", "text": "Destroy 4 rival airboats" },
+      { "id": "m_04_g3", "text": "Achieve at least 70% shooting accuracy" }
+    ],
+    "tips": [
+      "Keep moving during the ambush—stopping in the reeds makes you an easy target."
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "news_01",
+    "title": "Exploring the Regions of Leonida: Vice City, Keys & Grassrivers",
+    "category": "Guide",
+    "date": "Nov 2026",
+    "readTime": "3 min read",
+    "summary": "A complete breakdown of the major districts, biomes, and hidden landmarks to visit first.",
+    "paragraphs": [
+      "Leonida stretches far beyond the neon skyline of Vice City. From the winding airboat channels of the Grassrivers to the sun-drenched islands of the Leonida Keys, every region offers unique vehicles, side activities, and collectibles.",
+      "Players starting out should focus on unlocking safehouses near Downtown Vice and Vice Beach to shorten travel times during early heists.",
+      "Use the Interactive Map tab in this guide to filter landmarks, safehouses, and stunt jumps as you explore."
+    ]
+  },
+  {
+    "id": "news_02",
+    "title": "PS5 & Xbox Series X|S Performance Modes Explained",
+    "category": "Updates",
+    "date": "Nov 2026",
+    "readTime": "2 min read",
+    "summary": "Comparing Fidelity Mode vs Performance Mode for smoother driving and gunplay.",
+    "paragraphs": [
+      "Both PS5 and Xbox Series X offer graphics presets balancing resolution, ray-traced reflections, and frame rate.",
+      "For high-speed street races and Gold Medal mission replays, switching to Performance Mode provides faster controller responsiveness during tight corners and shootouts."
+    ]
+  },
+  {
+    "id": "news_03",
+    "title": "100% Completion Checklist: Don't Miss These Early Collectibles",
+    "category": "Guide",
+    "date": "Nov 2026",
+    "readTime": "4 min read",
+    "summary": "Plan your route early to avoid backtracking across the entire Leonida map.",
+    "paragraphs": [
+      "Tracking collectibles from Chapter 1 saves hours of post-game searching. Whenever you finish a story mission in a new district, open the Map tab and sweep nearby Hidden Flamingos and Stunt Jumps.",
+      "Remember that activating cheat codes disables trophy unlocks for the active session—always keep a clean manual save slot."
+    ]
+  }
+]
