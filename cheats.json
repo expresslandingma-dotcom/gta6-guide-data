@@ -1,65 +1,750 @@
 [
   {
-    "id": "cheat_invincible",
-    "title": "Invincibility (5 Minutes)",
+    "id": "cheat_player_01",
+    "title": "$250,000 Cash",
     "category": "player",
-    "effect": "Become immune to bullets, explosions, and fall damage for 5 minutes.",
-    "ps5": ["RIGHT", "X", "RIGHT", "LEFT", "RIGHT", "R1", "RIGHT", "LEFT", "X", "TRIANGLE"],
-    "xbox": ["RIGHT", "A", "RIGHT", "LEFT", "RIGHT", "RB", "RIGHT", "LEFT", "A", "Y"],
-    "phone": "1-999-724-654-5537"
+    "effect": "Instantly adds $250,000 to your current character's cash balance.",
+    "arrows": [
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "UP",
+      "LEFT",
+      "DOWN",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Complete the main story.",
+    "codeConfirmed": true
   },
   {
-    "id": "cheat_max_health",
-    "title": "Max Health & Armor",
+    "id": "cheat_player_02",
+    "title": "Unlimited Focus",
     "category": "player",
-    "effect": "Instantly refills health, armor, and repairs your current vehicle.",
-    "ps5": ["CIRCLE", "L1", "TRIANGLE", "R2", "X", "SQUARE", "CIRCLE", "RIGHT", "SQUARE", "L1", "L1", "L1"],
-    "xbox": ["B", "LB", "Y", "RT", "A", "X", "B", "RIGHT", "X", "LB", "LB", "LB"],
-    "phone": "1-999-887-853"
+    "effect": "Special Focus ability meter never drains during combat or driving.",
+    "arrows": [
+      "DOWN",
+      "UP",
+      "UP",
+      "DOWN",
+      "UP",
+      "DOWN",
+      "UP",
+      "DOWN",
+      "UP",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Complete the main story.",
+    "codeConfirmed": true
   },
   {
-    "id": "cheat_lower_wanted",
-    "title": "Lower Wanted Level",
+    "id": "cheat_player_03",
+    "title": "Body Armor",
     "category": "player",
-    "effect": "Removes one star from your current wanted level.",
-    "ps5": ["R1", "R1", "CIRCLE", "R2", "RIGHT", "LEFT", "RIGHT", "LEFT", "RIGHT", "LEFT"],
-    "xbox": ["RB", "RB", "B", "RT", "RIGHT", "LEFT", "RIGHT", "LEFT", "RIGHT", "LEFT"],
-    "phone": "1-999-529-93787"
+    "effect": "Refills and equips full body armor in your active loadout.",
+    "arrows": [
+      "DOWN",
+      "UP",
+      "LEFT",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "DOWN",
+      "DOWN"
+    ],
+    "unlockRequirement": "Complete 100 workouts across Leonida.",
+    "codeConfirmed": true
   },
   {
-    "id": "cheat_weapons",
-    "title": "Give All Weapons & Ammo",
-    "category": "weapons",
-    "effect": "Equips a full arsenal with extra ammo.",
-    "ps5": ["TRIANGLE", "R2", "LEFT", "L1", "X", "RIGHT", "TRIANGLE", "DOWN", "SQUARE", "L1", "L1", "L1"],
-    "xbox": ["Y", "RT", "LEFT", "LB", "A", "RIGHT", "Y", "DOWN", "X", "LB", "LB", "LB"],
-    "phone": "1-999-866-587"
+    "id": "cheat_player_04",
+    "title": "Drunk Mode",
+    "category": "player",
+    "effect": "Makes Jason, Lucia, and your active partner visibly intoxicated and staggering.",
+    "arrows": [
+      "UP",
+      "LEFT",
+      "RIGHT",
+      "UP",
+      "UP",
+      "LEFT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Spend a total of $2,500 on alcohol.",
+    "codeConfirmed": true
   },
   {
-    "id": "cheat_supercar",
-    "title": "Spawn Vice Sports Car",
-    "category": "vehicles",
-    "effect": "Spawns a high-speed coupe directly in front of your character.",
-    "ps5": ["R1", "CIRCLE", "R2", "RIGHT", "L1", "L2", "X", "X", "SQUARE", "R1"],
-    "xbox": ["RB", "B", "RT", "RIGHT", "LB", "LT", "A", "A", "X", "RB"],
-    "phone": "1-999-266-38"
+    "id": "cheat_player_05",
+    "title": "Raise Heat Level",
+    "category": "player",
+    "effect": "Escalates regional police heat and patrol alertness across the map.",
+    "arrows": [
+      "LEFT",
+      "DOWN",
+      "RIGHT",
+      "DOWN",
+      "UP",
+      "DOWN",
+      "UP"
+    ],
+    "unlockRequirement": "Escape a 3-star Wanted Level 25 times.",
+    "codeConfirmed": true
   },
   {
-    "id": "cheat_heli",
-    "title": "Spawn Attack Helicopter",
-    "category": "vehicles",
-    "effect": "Spawns an armed helicopter nearby (requires open space).",
-    "ps5": ["CIRCLE", "CIRCLE", "L1", "CIRCLE", "CIRCLE", "CIRCLE", "L1", "L2", "R1", "TRIANGLE", "CIRCLE", "TRIANGLE"],
-    "xbox": ["B", "B", "LB", "B", "B", "B", "LB", "LT", "RB", "Y", "B", "Y"],
-    "phone": "1-999-289-9633"
+    "id": "cheat_player_06",
+    "title": "Raise Wanted Level",
+    "category": "player",
+    "effect": "Immediately raises your active Wanted Level stars.",
+    "arrows": [
+      "LEFT",
+      "DOWN",
+      "RIGHT",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "UP"
+    ],
+    "unlockRequirement": "Escape a 3-star Wanted Level 50 times.",
+    "codeConfirmed": true
   },
   {
-    "id": "cheat_weather",
+    "id": "cheat_player_07",
+    "title": "No Fall Damage",
+    "category": "player",
+    "effect": "Grants complete immunity to fall damage from any height.",
+    "arrows": [
+      "DOWN",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "UP",
+      "DOWN"
+    ],
+    "unlockRequirement": "Survive 20 freefalls from 40+ feet.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_player_08",
+    "title": "Parachute",
+    "category": "player",
+    "effect": "Equips a parachute directly into your character's loadout.",
+    "arrows": [
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "UP",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Complete 50 skydives or BASE jumps (300ft+).",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_player_09",
+    "title": "Repair Vehicle",
+    "category": "player",
+    "effect": "Instantly restores full health and bodywork to the vehicle you are driving.",
+    "arrows": [],
+    "unlockRequirement": "Finish 1st place in 10 races at Leonida raceways.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_player_10",
+    "title": "Unlimited Nitrous",
+    "category": "player",
+    "effect": "Vehicle nitrous boost never runs out while driving.",
+    "arrows": [],
+    "unlockRequirement": "Complete 50 Stunt Jumps across Leonida.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_combat_01",
+    "title": "Attack Force",
+    "category": "combat",
+    "effect": "Bullets and melee strikes launch enemies flying with massive knockback force.",
+    "arrows": [
+      "DOWN",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "UP",
+      "DOWN"
+    ],
+    "unlockRequirement": "Complete the main story.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_combat_02",
+    "title": "Exploding Balls",
+    "category": "combat",
+    "effect": "Thrown objects and melee strikes trigger explosive blasts on impact.",
+    "arrows": [
+      "DOWN",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Deal explosive damage to 20 enemies.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_combat_03",
+    "title": "Max Ammo",
+    "category": "combat",
+    "effect": "Refills ammunition for every weapon currently in your inventory.",
+    "arrows": [
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP",
+      "DOWN",
+      "LEFT"
+    ],
+    "unlockRequirement": "Win 25 Bronze medals or higher at shooting ranges.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_combat_04",
+    "title": "All Explosive Weapons",
+    "category": "combat",
+    "effect": "Grants heavy explosive ordnance directly to your active loadout.",
+    "arrows": [],
+    "unlockRequirement": "Throw 100 grenades.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_combat_05",
+    "title": "Exploding Bottles",
+    "category": "combat",
+    "effect": "Molotov cocktails detonate with massively amplified blast radius.",
+    "arrows": [],
+    "unlockRequirement": "Throw 100 Molotov cocktails.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_combat_06",
+    "title": "Explosive Shotgun",
+    "category": "combat",
+    "effect": "Shotgun blasts fire explosive payloads on contact.",
+    "arrows": [],
+    "unlockRequirement": "Deal explosive damage to 100 enemies.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_combat_07",
+    "title": "Incendiary Ammo",
+    "category": "combat",
+    "effect": "Firearm bullets ignite enemies and flammable targets on impact.",
+    "arrows": [],
+    "unlockRequirement": "Set 100 enemies or targets on fire.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_01",
+    "title": "MTL Pumper Fire Truck",
+    "category": "vehicle",
+    "effect": "Spawns an MTL Pumper Fire Truck right in front of you.",
+    "arrows": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "RIGHT",
+      "RIGHT",
+      "UP"
+    ],
+    "unlockRequirement": "Complete the main story & discover in Progress Menu.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_veh_02",
+    "title": "HVY Bulldozer",
+    "category": "vehicle",
+    "effect": "Spawns a heavy-duty HVY Bulldozer with functional front scoop.",
+    "arrows": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "RIGHT",
+      "RIGHT",
+      "DOWN"
+    ],
+    "unlockRequirement": "Complete the main story & discover in Progress Menu.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_veh_03",
+    "title": "Interstate Ambulance",
+    "category": "vehicle",
+    "effect": "Spawns an emergency Interstate Ambulance nearby.",
+    "arrows": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Complete the main story & discover in Progress Menu.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_veh_04",
+    "title": "Maibatsu Boomazoom",
+    "category": "vehicle",
+    "effect": "Spawns the agile Maibatsu Boomazoom street ride.",
+    "arrows": [
+      "LEFT",
+      "UP",
+      "RIGHT",
+      "DOWN",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "LEFT"
+    ],
+    "unlockRequirement": "Complete 5 Shopping challenges.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_veh_05",
+    "title": "Maibatsu Sanchez",
+    "category": "vehicle",
+    "effect": "Spawns a Maibatsu Sanchez off-road dirt bike.",
+    "arrows": [],
+    "unlockRequirement": "Complete 5 Criminal challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_06",
+    "title": "Vapid Stanier G2 Taxi",
+    "category": "vehicle",
+    "effect": "Spawns a classic Vice City Vapid Stanier G2 Taxi.",
+    "arrows": [],
+    "unlockRequirement": "Complete 5 Sports challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_07",
+    "title": "Lapwing Mallard",
+    "category": "vehicle",
+    "effect": "Spawns a nimble Lapwing Mallard stunt plane.",
+    "arrows": [],
+    "unlockRequirement": "Complete 5 Vehicle challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_08",
+    "title": "Speeder 700 GT",
+    "category": "vehicle",
+    "effect": "Spawns a high-speed Speeder 700 GT speedboat.",
+    "arrows": [],
+    "unlockRequirement": "Complete 5 Combat challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_09",
+    "title": "Nagasaki Sea Sparrow",
+    "category": "vehicle",
+    "effect": "Spawns a Nagasaki Sea Sparrow amphibious helicopter.",
+    "arrows": [],
+    "unlockRequirement": "Complete 5 Exploration challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_10",
+    "title": "Nagasaki Carbon RS",
+    "category": "vehicle",
+    "effect": "Spawns a high-performance Nagasaki Carbon RS superbike.",
+    "arrows": [],
+    "unlockRequirement": "Complete all Exploration challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_11",
+    "title": "'65 Vapid Dominator",
+    "category": "vehicle",
+    "effect": "Spawns the classic 1965 Vapid Dominator muscle car.",
+    "arrows": [],
+    "unlockRequirement": "Complete all Fitness challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_12",
+    "title": "Progen Emerus",
+    "category": "vehicle",
+    "effect": "Spawns a Progen Emerus hypercar.",
+    "arrows": [],
+    "unlockRequirement": "Complete all Vehicle challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_13",
+    "title": "Inflatable Flamingo",
+    "category": "vehicle",
+    "effect": "Spawns a ridable novelty Inflatable Flamingo float.",
+    "arrows": [],
+    "unlockRequirement": "Destroy all 50 Flamingo collectibles.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_14",
+    "title": "Brimstone Golfer",
+    "category": "vehicle",
+    "effect": "Spawns a Brimstone Golfer utility golf cart.",
+    "arrows": [],
+    "unlockRequirement": "Complete all Sports challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_15",
+    "title": "Hauners Rhino Tank",
+    "category": "vehicle",
+    "effect": "Spawns an armored Hauners Rhino Tank with live main cannon.",
+    "arrows": [],
+    "unlockRequirement": "Complete all Survival challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_16",
+    "title": "Western Zombie Bobber",
+    "category": "vehicle",
+    "effect": "Spawns a Western Zombie Bobber chopper motorcycle.",
+    "arrows": [],
+    "unlockRequirement": "Complete all Criminal challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_17",
+    "title": "Truffade Thrax",
+    "category": "vehicle",
+    "effect": "Spawns an ultra-luxury Truffade Thrax hypercar.",
+    "arrows": [],
+    "unlockRequirement": "Complete all Shopping challenges.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_veh_18",
+    "title": "Hauners P-996 LAZER",
+    "category": "vehicle",
+    "effect": "Spawns the military Hauners P-996 LAZER fighter jet.",
+    "arrows": [],
+    "unlockRequirement": "Complete ALL challenge categories in the Progress Menu.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_env_01",
     "title": "Cycle Weather",
-    "category": "world",
-    "effect": "Switches between sunny, tropical storm, neon fog, and clear skies.",
-    "ps5": ["R2", "X", "L1", "L1", "L2", "L2", "L2", "SQUARE"],
-    "xbox": ["RT", "A", "LB", "LB", "LT", "LT", "LT", "X"],
-    "phone": "1-999-625-348-7246"
+    "category": "environment",
+    "effect": "Cycles through sunny skies, tropical storms, fog, rain, and overcast Leonida weather.",
+    "arrows": [
+      "DOWN",
+      "RIGHT",
+      "UP",
+      "DOWN",
+      "RIGHT",
+      "UP",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Reveal the entire Leonida map.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_env_02",
+    "title": "Move Time Forward",
+    "category": "environment",
+    "effect": "Advances the in-game clock forward on demand.",
+    "arrows": [],
+    "unlockRequirement": "Find 10 Collectible Watches.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_env_03",
+    "title": "Pause Time of Day",
+    "category": "environment",
+    "effect": "Freezes the sun/moon and lighting at the current time of day.",
+    "arrows": [],
+    "unlockRequirement": "Find 20 Collectible Watches.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_filter_01",
+    "title": "Golden Hour Filter",
+    "category": "filter",
+    "effect": "Applies a warm golden cinematic grade with widescreen letterbox bars.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "UP"
+    ],
+    "unlockRequirement": "Spend 4 hours holding hands with your partner.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_02",
+    "title": "Powdered Sugar Filter",
+    "category": "filter",
+    "effect": "Transforms Leonida into a bright white world with sparkling highlights.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Scan all space debris using WAiNK.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_03",
+    "title": "Pinhole Filter",
+    "category": "filter",
+    "effect": "Applies a vintage pinhole camera lens vignette.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "DOWN"
+    ],
+    "unlockRequirement": "Clear 25 gang operations with your partner.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_04",
+    "title": "Neon Jungle Filter",
+    "category": "filter",
+    "effect": "Highlights Vice City and Leonida in vibrant glowing neon outlines.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "UP",
+      "LEFT"
+    ],
+    "unlockRequirement": "Discover all 16 Girlypop Vehicles.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_05",
+    "title": "Yesteryear Filter",
+    "category": "filter",
+    "effect": "Applies a retro black-and-white CRT television scanline filter.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "UP"
+    ],
+    "unlockRequirement": "Discover the Ridgway landmark.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_06",
+    "title": "Cataclysm Filter",
+    "category": "filter",
+    "effect": "Fills the atmosphere with dense, murky apocalyptic smoke.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Discover Martha's Vamos in the Progress Menu.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_07",
+    "title": "Videotape Filter",
+    "category": "filter",
+    "effect": "Applies an 80s VHS camcorder tape effect with chromatic tracking lines.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "DOWN"
+    ],
+    "unlockRequirement": "Complete 50 activities with your partner.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_08",
+    "title": "Dark Mirror Filter",
+    "category": "filter",
+    "effect": "Inverts the screen upside down in stark high-contrast shadow.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "LEFT"
+    ],
+    "unlockRequirement": "Earn $500,000 selling vehicles.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_09",
+    "title": "Migraine Filter",
+    "category": "filter",
+    "effect": "Applies a wavy, blurred visual distortion across the screen.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "UP"
+    ],
+    "unlockRequirement": "Survive 6 minutes with a 6-Star Wanted Level.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_10",
+    "title": "Dollhouse Filter",
+    "category": "filter",
+    "effect": "Applies a hyper-vivid color palette with a narrow tilt-shift aspect ratio.",
+    "arrows": [
+      "DOWN",
+      "DOWN",
+      "UP",
+      "RIGHT",
+      "RIGHT",
+      "UP",
+      "LEFT",
+      "LEFT",
+      "DOWN",
+      "RIGHT"
+    ],
+    "unlockRequirement": "Spend 8 hours with your partner.",
+    "codeConfirmed": true
+  },
+  {
+    "id": "cheat_filter_11",
+    "title": "Bubblegum Filter",
+    "category": "filter",
+    "effect": "Paints Vice City in pastel pink and cyan retro pop tones.",
+    "arrows": [],
+    "unlockRequirement": "Unlock via Progress Menu filter milestone.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_filter_12",
+    "title": "Pixel Art Filter",
+    "category": "filter",
+    "effect": "Transforms gameplay into crunchy low-res retro pixel art.",
+    "arrows": [],
+    "unlockRequirement": "Unlock via Progress Menu filter milestone.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_filter_13",
+    "title": "Faded Glory Filter",
+    "category": "filter",
+    "effect": "Applies a sun-bleached 1970s Polaroid photograph tint.",
+    "arrows": [],
+    "unlockRequirement": "Unlock via Progress Menu filter milestone.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_filter_14",
+    "title": "Hellscape Filter",
+    "category": "filter",
+    "effect": "Bathes Leonida in fiery crimson lighting and embers.",
+    "arrows": [],
+    "unlockRequirement": "Unlock via Progress Menu filter milestone.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_filter_15",
+    "title": "Fisheye Filter",
+    "category": "filter",
+    "effect": "Adds an ultra-wide skate-video fisheye camera lens warp.",
+    "arrows": [],
+    "unlockRequirement": "Unlock via Progress Menu filter milestone.",
+    "codeConfirmed": false
+  },
+  {
+    "id": "cheat_filter_16",
+    "title": "Noir Filter",
+    "category": "filter",
+    "effect": "Classic high-contrast monochrome detective cinema look.",
+    "arrows": [],
+    "unlockRequirement": "Unlock via Progress Menu filter milestone.",
+    "codeConfirmed": false
   }
 ]

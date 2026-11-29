@@ -1,72 +1,512 @@
 [
   {
-    "id": "tr_01",
-    "title": "King of Leonida",
-    "grade": "platinum",
+    "id": "trophy_001",
+    "title": "Vice Got a Price!",
+    "tier": "platinum",
+    "gamerscore": 0,
+    "category": "completion",
+    "hidden": false,
+    "description": "Earn all other single-player trophies in Grand Theft Auto VI.",
+    "tip": "There are no online trophies and no mission gold medals required. Avoid activating cheat codes on your main save file, as cheats disable trophy unlocks."
+  },
+  {
+    "id": "trophy_002",
+    "title": "A Long Road",
+    "tier": "gold",
     "gamerscore": 100,
-    "description": "Unlock all other trophies in Vice City and Leonida.",
-    "guide": "Complete 100% of story missions, collectibles, stunt jumps, and miscellaneous challenges.",
-    "missable": false,
-    "secret": false
+    "category": "completion",
+    "hidden": false,
+    "description": "Attain 100% Game Completion in Grand Theft Auto VI.",
+    "tip": "You do not need 100% of every sub-list — the checklist requires completing main story missions, key Strangers & Freaks strands, scanning 200/277 base vehicles, studying 100/255 animals via binoculars, and completing 70/80 challenges."
   },
   {
-    "id": "tr_02",
-    "title": "Partners in Crime",
-    "grade": "gold",
+    "id": "trophy_003",
+    "title": "You Gotta Know When to Get Off",
+    "tier": "gold",
     "gamerscore": 80,
-    "description": "Complete the main story campaign.",
-    "guide": "Finish all main story chapters with Lucia and Jason. Unlocks automatically during the final credits.",
-    "missable": false,
-    "secret": false
+    "category": "story",
+    "hidden": true,
+    "description": "Complete the final story mission of Grand Theft Auto VI.",
+    "tip": "Automatically unlocks upon finishing Chapter 5's finale (The End of the Road). Make a manual save before Protective Custody to preserve a clean endgame state."
   },
   {
-    "id": "tr_03",
-    "title": "Solid Gold Legend",
-    "grade": "gold",
-    "gamerscore": 70,
-    "description": "Earn Gold Medals across 50 story missions.",
-    "guide": "Replay shorter Chapter 1 and Chapter 2 missions from the pause menu to stack easy Gold Medals.",
-    "missable": false,
-    "secret": false
-  },
-  {
-    "id": "tr_04",
-    "title": "Flamingo Collector",
-    "grade": "silver",
+    "id": "trophy_004",
+    "title": "Cunning Stunts",
+    "tier": "silver",
     "gamerscore": 40,
-    "description": "Discover and collect all Hidden Flamingos across Leonida.",
-    "guide": "Use the Interactive Map tab and filter by Collectibles to track every location.",
-    "missable": false,
-    "secret": false
+    "category": "collectible",
+    "hidden": false,
+    "description": "Complete 250 Stunts across Leonida.",
+    "tip": "Use a fast sports bike or lightweight supercar and filter Stunt Jumps on the interactive Leonida Map to sweep each county systematically."
   },
   {
-    "id": "tr_05",
-    "title": "No Witnesses",
-    "grade": "silver",
+    "id": "trophy_005",
+    "title": "The Shootist",
+    "tier": "silver",
+    "gamerscore": 40,
+    "category": "combat",
+    "hidden": false,
+    "description": "Earn a Gold Medal in all Shooting Range challenges.",
+    "tip": "Upgrade weapons with extended magazines and recoil-reducing attachments before attempting Gold scores; aim strictly for headshots/center multipliers to maintain streaks."
+  },
+  {
+    "id": "trophy_006",
+    "title": "Strangers & Freaks",
+    "tier": "silver",
+    "gamerscore": 40,
+    "category": "activity",
+    "hidden": false,
+    "description": "Complete 8 mission strands for strangers across the state of Leonida.",
+    "tip": "Watch for question-mark encounters across Vice City, Kelly County, and the Keys — several stranger finales also unlock their own Bronze trophies."
+  },
+  {
+    "id": "trophy_007",
+    "title": "Don't Touch My Deck",
+    "tier": "silver",
     "gamerscore": 35,
-    "description": "Complete the Neon Harbor Heist without triggering a single alarm.",
-    "guide": "Equip a suppressed pistol before starting Chapter 2 and disable the deck guards quietly.",
-    "missable": true,
-    "secret": false
+    "category": "collectible",
+    "hidden": false,
+    "description": "Complete 3 Collectible Card sets.",
+    "tip": "Use Focus Mode (L3 + R3) inside shops, bars, and landmarks to spot glowing Collectible Cards quickly."
   },
   {
-    "id": "tr_06",
-    "title": "Airborne in Vice",
-    "grade": "bronze",
-    "gamerscore": 20,
-    "description": "Successfully land 25 Stunt Jumps.",
-    "guide": "Use a fast motorcycle or sports car and check the Stunt Jumps category on the Map tab.",
-    "missable": false,
-    "secret": false
+    "id": "trophy_008",
+    "title": "You WAiNKer!",
+    "tier": "silver",
+    "gamerscore": 35,
+    "category": "collectible",
+    "hidden": false,
+    "description": "Use WAiNK at 100 different locations across Leonida.",
+    "tip": "Pull out your in-game phone and check in with WAiNK whenever you visit a new Vice City landmark, beach spot, or county town."
   },
   {
-    "id": "tr_07",
-    "title": "Keys to the City",
-    "grade": "bronze",
+    "id": "trophy_009",
+    "title": "Maximum Withdrawal",
+    "tier": "silver",
+    "gamerscore": 40,
+    "category": "heist",
+    "hidden": false,
+    "description": "Rob 5 Bank Vaults and successfully escape.",
+    "tip": "Bring a getaway car with bulletproof tires and plan a highway or alley escape route before cracking each vault."
+  },
+  {
+    "id": "trophy_010",
+    "title": "Just Like Paradise",
+    "tier": "bronze",
     "gamerscore": 15,
-    "description": "Purchase your first safehouse property in Leonida Keys.",
-    "guide": "Save at least $50,000 from early heists and visit the real estate listing south of Vice Beach.",
-    "missable": false,
-    "secret": true
+    "category": "story",
+    "hidden": true,
+    "description": "Complete the mission 'Gone Fishing'.",
+    "tip": "Automatic story trophy earned right after rescuing Donnie and returning to Key Lento in Chapter 1."
+  },
+  {
+    "id": "trophy_011",
+    "title": "Paradise Lost",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete Chapter 1: Just Like Paradise.",
+    "tip": "Unlocks automatically upon completing Discharge Time and arriving in Port Gellhorn."
+  },
+  {
+    "id": "trophy_012",
+    "title": "T***, Ass, Drug Money",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete Chapter 2: Paradise Lost.",
+    "tip": "Unlocks automatically upon completing Checking Out and departing Port Gellhorn for Vice City."
+  },
+  {
+    "id": "trophy_013",
+    "title": "Vice City, Baby!",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete Chapter 3.",
+    "tip": "Unlocks automatically after surviving The Cartel Heist and transitioning to Ocean Beach."
+  },
+  {
+    "id": "trophy_014",
+    "title": "Top of the World, Ma",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete Chapter 4: Vice City, Baby.",
+    "tip": "Unlocks automatically after Starting From Zero rolls into the final chapter."
+  },
+  {
+    "id": "trophy_015",
+    "title": "Trust",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete the Chapter 2 mission 'Breakfast Run'.",
+    "tip": "Automatic story milestone in Port Gellhorn right before unlocking free character switching."
+  },
+  {
+    "id": "trophy_016",
+    "title": "Break the Bank",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete 'The Cartel Heist'.",
+    "tip": "Automatic story trophy awarded after pulling off the Sinfrontera National Bank job at the end of Chapter 3."
+  },
+  {
+    "id": "trophy_017",
+    "title": "Family Matters",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete the Chapter 4 mission 'Child's Play'.",
+    "tip": "Automatic story progression trophy during the Vice City airport buildup."
+  },
+  {
+    "id": "trophy_018",
+    "title": "DWNFALL",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete the Chapter 4 mission 'Headliners'.",
+    "tip": "Automatic story progression trophy unlocked after the Vice Beach VIP event mission."
+  },
+  {
+    "id": "trophy_019",
+    "title": "Hi-Jacked",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete 'VCIA Takedown'.",
+    "tip": "Automatic story trophy for finishing the Vice City International Airport strike. Don't forget to grab Francisco's LMG-6 in the hangar during the raid!"
+  },
+  {
+    "id": "trophy_020",
+    "title": "Snow Storm",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "story",
+    "hidden": true,
+    "description": "Complete 'Operation Savage Glory'.",
+    "tip": "Automatic story trophy earned near the climax of Chapter 5. Stock up on maximum armor before starting."
+  },
+  {
+    "id": "trophy_021",
+    "title": "Master of None",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": false,
+    "description": "Try each type of side activity at least once.",
+    "tip": "Filter Activities on the Leonida Map and play one round of each minigame (golf, tennis, bowling, fishing, pool, arcade, shooting range, racing, etc.)."
+  },
+  {
+    "id": "trophy_022",
+    "title": "Top Fun",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "activity",
+    "hidden": false,
+    "description": "Win a Top Fun Drone Race at every location.",
+    "tip": "Practice sharp banking turns on the first drone course — keeping steady altitude saves huge time through tight checkpoints."
+  },
+  {
+    "id": "trophy_023",
+    "title": "Earn Cash, Not Kudos",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "activity",
+    "hidden": false,
+    "description": "Win 20 different races across Leonida.",
+    "tip": "Upgrade a top-tier sports car or superbike with full engine/turbo mods before tackling street circuits and Gellhorn Raceway events."
+  },
+  {
+    "id": "trophy_024",
+    "title": "Baited My Tackle",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": false,
+    "description": "Beat Cal Hampton in a fishing challenge.",
+    "tip": "Head to Gambit Bay and reel in a Stoplight Parrotfish weighing over 2 lbs to beat Cal's record cleanly."
+  },
+  {
+    "id": "trophy_025",
+    "title": "Stick Fiddler",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": false,
+    "description": "Complete an arcade cabinet game.",
+    "tip": "Visit the Salty Anchor arcade cabinet and beat 'Bang for Your Buck' for one of the quickest clears."
+  },
+  {
+    "id": "trophy_026",
+    "title": "Road to Rehabilitation",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": true,
+    "description": "Complete the final stranger mission for Andy.",
+    "tip": "Follow all of Andy's Strangers & Freaks appearances on the map until his storyline wraps up."
+  },
+  {
+    "id": "trophy_027",
+    "title": "This Was No Boat Accident",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": true,
+    "description": "Complete the final stranger mission for Kenton.",
+    "tip": "Check coastal marinas and Leonida Keys harbors to progress Kenton's nautical stranger strand."
+  },
+  {
+    "id": "trophy_028",
+    "title": "The Lone Rider",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": true,
+    "description": "Complete the final stranger mission for Billy.",
+    "tip": "Keep a reliable motorcycle ready for Billy's highway and backroad encounters."
+  },
+  {
+    "id": "trophy_029",
+    "title": "Supply & Demand",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": true,
+    "description": "Complete the final stranger mission for Randy.",
+    "tip": "Finish every stage of Randy's side strand across central Leonida."
+  },
+  {
+    "id": "trophy_030",
+    "title": "Spin On This!",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": true,
+    "description": "Complete the final stranger mission for Tyrone.",
+    "tip": "Follow up on Tyrone's Vice City side markers after meeting him in Chapter 3."
+  },
+  {
+    "id": "trophy_031",
+    "title": "Positive Mental Attitude",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "collectible",
+    "hidden": false,
+    "description": "Meditate at every meditation spot across Leonida.",
+    "tip": "Visit serene scenic overlooks along Vice Beach, Mount Kalaga, Lake Leonida, and the Keys — all remain accessible in post-game free roam."
+  },
+  {
+    "id": "trophy_032",
+    "title": "Fair Game",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": false,
+    "description": "Hunt a unique legendary animal for Bret.",
+    "tip": "Equip binoculars and a scoped rifle in Grassrivers or Mount Kalaga National Park to track and cleanly down Bret's target."
+  },
+  {
+    "id": "trophy_033",
+    "title": "In The Beginning…",
+    "tier": "bronze",
+    "gamerscore": 10,
+    "category": "activity",
+    "hidden": false,
+    "description": "Enjoy a cocktail with a view on Ocean Beach.",
+    "tip": "Stop by an oceanfront bar or rooftop lounge along Shore Dr in Ocean Beach (Vice Beach) and order a drink."
+  },
+  {
+    "id": "trophy_034",
+    "title": "Let's Go Bowling",
+    "tier": "bronze",
+    "gamerscore": 10,
+    "category": "activity",
+    "hidden": false,
+    "description": "Follow-through at the Kolt & Associates' bowling alley.",
+    "tip": "Head to the Kolt & Associates bowling alley and bowl a strike / complete a clean frame."
+  },
+  {
+    "id": "trophy_035",
+    "title": "Personal Best",
+    "tier": "bronze",
+    "gamerscore": 10,
+    "category": "activity",
+    "hidden": false,
+    "description": "A partnership with mass appeal.",
+    "tip": "Spend hangout time together with Jason and Lucia completing partner activities to max out your duo bond meter."
+  },
+  {
+    "id": "trophy_036",
+    "title": "The Goodtime State",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "collectible",
+    "hidden": false,
+    "description": "Explore all of Leonida (uncover 100% of the map).",
+    "tip": "Steal a helicopter or plane from VCIA and fly systematically across all 5 counties (including northern barrier islands and outer Keys) to unfog the entire map — also unlocks the Cycle Weather cheat!"
+  },
+  {
+    "id": "trophy_037",
+    "title": "One Last Thing",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "completion",
+    "hidden": false,
+    "description": "Complete 50 Challenges in the Progress Menu.",
+    "tip": "Mix quick early challenges across Sports, Shopping, Exploration, and Combat — you'll need 70/80 anyway for 100% completion."
+  },
+  {
+    "id": "trophy_038",
+    "title": "Little Boxes",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "collectible",
+    "hidden": false,
+    "description": "Purchase all 8 garage properties across Leonida.",
+    "tip": "Save heist payouts from Chapters 3 and 4 to buy out all 8 purchasable garages on the real estate network."
+  },
+  {
+    "id": "trophy_039",
+    "title": "On the Spot",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": false,
+    "description": "Register 10 vehicles to the Scooter Bros app.",
+    "tip": "Open the Scooter Bros app on your in-game phone and register 10 owned or eligible rides for on-demand delivery."
+  },
+  {
+    "id": "trophy_040",
+    "title": "Gunslinger",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "combat",
+    "hidden": false,
+    "description": "Take down 5 enemies in a single use of Combat Focus.",
+    "tip": "Activate Focus Mode (L3 + R3) with a high-capacity rifle or SMG inside a crowded gang hideout and chain 5 rapid headshots."
+  },
+  {
+    "id": "trophy_041",
+    "title": "Hot Together",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "combat",
+    "hidden": false,
+    "description": "Lose a 4-star Wanted Level with your partner and escape the heat.",
+    "tip": "Trigger a 4-star chase while hanging out with Jason & Lucia together, then duck into Port Vice City shipping alleys or underground tunnels until the stars clear."
+  },
+  {
+    "id": "trophy_042",
+    "title": "Pest Control",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "heist",
+    "hidden": false,
+    "description": "Rob an Illegal Operation belonging to each of the 9 gangs across Leonida.",
+    "tip": "Check gang territories across all 5 counties (Vice City, Kelly County, Ambrosia, Keys, Lummox) and hit at least one stash house per gang."
+  },
+  {
+    "id": "trophy_043",
+    "title": "Retail Therapy",
+    "tier": "bronze",
+    "gamerscore": 20,
+    "category": "heist",
+    "hidden": false,
+    "description": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+    "tip": "Pick a dense cluster of 3 convenience/liquor stores in Vice City or Ocean Beach, park outside each door, and hit all 3 in under 3 minutes while keeping stars active."
+  },
+  {
+    "id": "trophy_044",
+    "title": "Sneakthief",
+    "tier": "bronze",
+    "gamerscore": 10,
+    "category": "heist",
+    "hidden": false,
+    "description": "Rob a jewelry store without being detected.",
+    "tip": "Scout the cameras and silent alarm switch first, neutralize the lone guard quietly, and slip out the back exit before police are alerted."
+  },
+  {
+    "id": "trophy_045",
+    "title": "A Classic Blitz Play",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "heist",
+    "hidden": false,
+    "description": "Rob an Armored Truck and successfully escape.",
+    "tip": "Use a sticky bomb on the rear doors of a roaming security van, grab the cash bags immediately, and ditch your wanted level."
+  },
+  {
+    "id": "trophy_046",
+    "title": "Capital Offense",
+    "tier": "bronze",
+    "gamerscore": 10,
+    "category": "heist",
+    "hidden": false,
+    "description": "Smash your way out of a vehicle showroom in classic style.",
+    "tip": "Use a key cloner inside a luxury car dealership in southern Vice City, hop into the display supercar, and crash straight through the front glass window!"
+  },
+  {
+    "id": "trophy_047",
+    "title": "Catch Me If You Can",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "activity",
+    "hidden": false,
+    "description": "Make an unscheduled departure at Vice City International Airport (VCIA).",
+    "tip": "Breach the VCIA runway perimeter, commandeer a parked jet or light aircraft on the tarmac, and lift off cleanly into the sky."
+  },
+  {
+    "id": "trophy_048",
+    "title": "Challenging Tank",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "combat",
+    "hidden": false,
+    "description": "Kinda hot in these Rhinos.",
+    "tip": "Commandeer a Hauners Rhino Tank (without cheats enabled!) and cause heavy mayhem or survive military pressure inside the tank."
+  },
+  {
+    "id": "trophy_049",
+    "title": "Dime on the Dollar",
+    "tier": "bronze",
+    "gamerscore": 15,
+    "category": "heist",
+    "hidden": false,
+    "description": "Earn $250,000 laundering Marked Bills through your contacts.",
+    "tip": "Equip the Dye Pack Jammer when hitting cash trucks and vaults, then deliver your Marked Bills to contacts until you hit $250,000 laundered."
+  },
+  {
+    "id": "trophy_050",
+    "title": "Actions Speak Louder",
+    "tier": "bronze",
+    "gamerscore": 5,
+    "category": "activity",
+    "hidden": false,
+    "description": "Accumulate 500 gameplay actions across Leonida.",
+    "tip": "Every status/emoji action pop-up on the right side of the screen (interacting with NPCs, stunts, robberies, emotes) counts automatically as you play."
+  },
+  {
+    "id": "trophy_051",
+    "title": "Bad Luck, I Guess",
+    "tier": "bronze",
+    "gamerscore": 5,
+    "category": "heist",
+    "hidden": true,
+    "description": "Second time's the charm.",
+    "tip": "Switch to Lucia, independently rob the Payday Loans Store in Little Cuba (Vice City) to recreate her prologue heist, and escape the cops entirely on foot!"
   }
 ]

@@ -1,39 +1,171 @@
 [
   {
-    "id": "news_01",
-    "title": "Exploring the Regions of Leonida: Vice City, Keys & Grassrivers",
-    "category": "Guide",
-    "date": "Nov 2026",
-    "readTime": "3 min read",
-    "summary": "A complete breakdown of the major districts, biomes, and hidden landmarks to visit first.",
-    "paragraphs": [
-      "Leonida stretches far beyond the neon skyline of Vice City. From the winding airboat channels of the Grassrivers to the sun-drenched islands of the Leonida Keys, every region offers unique vehicles, side activities, and collectibles.",
-      "Players starting out should focus on unlocking safehouses near Downtown Vice and Vice Beach to shorten travel times during early heists.",
-      "Use the Interactive Map tab in this guide to filter landmarks, safehouses, and stunt jumps as you explore."
-    ]
-  },
-  {
-    "id": "news_02",
-    "title": "PS5 & Xbox Series X|S Performance Modes Explained",
-    "category": "Updates",
-    "date": "Nov 2026",
+    "id": "news_001",
+    "title": "Update 01.002.002 Live Now: Full Patch Notes (PS5 & Xbox)",
+    "category": "patch",
+    "date": "Nov 23, 2026",
     "readTime": "2 min read",
-    "summary": "Comparing Fidelity Mode vs Performance Mode for smoother driving and gunplay.",
-    "paragraphs": [
-      "Both PS5 and Xbox Series X offer graphics presets balancing resolution, ray-traced reflections, and frame rate.",
-      "For high-speed street races and Gold Medal mission replays, switching to Performance Mode provides faster controller responsiveness during tight corners and shootouts."
-    ]
+    "featured": true,
+    "tag": "PATCH 01.002.002",
+    "summary": "Rockstar rolls out a major stability hotfix (~603 MB on PS5, ~1.6 GB on Xbox Series X|S) fixing autosaves, stuck Wanted Levels, and progression phone calls.",
+    "bullets": [
+      "Resolved multiple general and miscellaneous game crashes across Leonida.",
+      "Fixed progression blockers where critical story phone calls failed to trigger.",
+      "Fixed an autosave bug where recent progress failed to record reliably.",
+      "Fixed a Wanted Level glitch that prevented stars from clearing after escaping police.",
+      "Fixed weather cycles occasionally locking on a single condition for extended periods.",
+      "Fixed the gym deadlift bar becoming unusable during workout sessions.",
+      "Fixed partner NPCs failing to hand over loot bags intended for Fence buyers."
+    ],
+    "body": "Just four days after Grand Theft Auto VI's global midnight rollout, Rockstar Games has deployed Update 01.002.002 (Xbox Version 1.0.2.2) focused squarely on stability and campaign progression polish. Players experiencing missing mission phone calls or stalled autosaves are strongly advised to install the patch immediately before continuing Chapters 3 through 5."
   },
   {
-    "id": "news_03",
-    "title": "100% Completion Checklist: Don't Miss These Early Collectibles",
-    "category": "Guide",
-    "date": "Nov 2026",
-    "readTime": "4 min read",
-    "summary": "Plan your route early to avoid backtracking across the entire Leonida map.",
-    "paragraphs": [
-      "Tracking collectibles from Chapter 1 saves hours of post-game searching. Whenever you finish a story mission in a new district, open the Map tab and sweep nearby Hidden Flamingos and Stunt Jumps.",
-      "Remember that activating cheat codes disables trophy unlocks for the active session—always keep a clean manual save slot."
-    ]
+    "id": "news_002",
+    "title": "GTA VI Shatters Records: $3.79B Day One & 50M+ Launch Week",
+    "category": "news",
+    "date": "Nov 26, 2026",
+    "readTime": "3 min read",
+    "featured": false,
+    "tag": "MILESTONE",
+    "summary": "Take-Two Interactive and Sony confirm Grand Theft Auto VI is the biggest entertainment launch in history, surpassing 50 million units in its opening week.",
+    "bullets": [
+      "Generated an unprecedented $3.79 billion in day-one global revenue on November 19, 2026.",
+      "Surpassed 50 million units sold worldwide within its opening week across PS5 and Xbox Series X|S.",
+      "Sony confirmed over 39 million unique PS5 players logged 683 million combined hours between Nov 19 and Nov 22."
+    ],
+    "body": "Following a decade of anticipation, Grand Theft Auto VI has officially rewritten entertainment industry records. PlayStation 5 accounted for over 75% of initial launch-week sales, making Leonida the most-visited open world in gaming history within 96 hours of release."
+  },
+  {
+    "id": "news_003",
+    "title": "Why GTA VI Runs Locked at 30 FPS on PS5 Pro & Xbox Series X|S",
+    "category": "tech",
+    "date": "Nov 22, 2026",
+    "readTime": "3 min read",
+    "featured": false,
+    "tag": "TECH ANALYSIS",
+    "summary": "Rockstar explains why console hardware prioritizes full ray-traced lighting and dense world simulation over a 60 FPS performance mode.",
+    "bullets": [
+      "All consoles — PS5, PS5 Pro, Xbox Series X, and Series S — target a locked 30 FPS cap.",
+      "PS5 Pro leverages its upgraded GPU and Sony's PSSR upscaling for sharper image clarity and richer ray-traced shadows & reflections.",
+      "Rockstar Technology Production Director Marc Chambers cited CPU simulation bottlenecks from dense NPC AI, traffic physics, and real-time global illumination."
+    ],
+    "body": "While PS5 Pro owners enjoy noticeably cleaner image reconstruction through PSSR and enhanced ray-traced reflections along Vice Beach, Rockstar confirmed the shared console CPU architecture keeps the underlying world simulation locked at a rock-steady 30 FPS across every current-gen platform."
+  },
+  {
+    "id": "news_004",
+    "title": "Warning: Create Manual Saves Before These 2 Story Missions",
+    "category": "guide",
+    "date": "Nov 25, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "MUST READ",
+    "summary": "Because GTA VI has no Pause Menu mission replay, players should create dedicated manual saves before Sunset (Ch. 4) and Protective Custody (Ch. 5).",
+    "bullets": [
+      "Chapter 4 Point of No Return: Picking up the message at the Y Hotel front desk triggers 'Sunset' — finish Eddie Acosta's Party, Felipe's Bad Driver, and Shayna's pickup beforehand.",
+      "Chapter 5 Point of No Return: Starting 'Protective Custody' locks you straight into the final endgame sequence.",
+      "Don't miss Francisco's LMG-6 inside the hangar during Chapter 4's 'VCIA Takedown'."
+    ],
+    "body": "Unlike GTA V, Grand Theft Auto VI does not include a Mission Replay option or Gold Medal replay screen. Creating a separate manual save slot right before 'Sunset' and again before 'Protective Custody' ensures you can revisit Vice Beach freely or replay the climax anytime."
+  },
+  {
+    "id": "news_005",
+    "title": "How GTA VI's New 61-Cheat Unlock System Works",
+    "category": "guide",
+    "date": "Nov 24, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "CHEATS GUIDE",
+    "summary": "No phone dial codes this time — GTA VI introduces 61 challenge-unlocked cheats entered via D-Pad combos after beating the campaign.",
+    "bullets": [
+      "Complete the main story to unlock the Cheats tab inside Pause > Progress > Cheats.",
+      "Complete individual gameplay challenges (workouts, skydives, WAiNK scans, partner hangouts) to unlock each cheat.",
+      "Input method (PS5 & Xbox): Press D-Pad Up → Hold L1/LB + tap R1/RB → enter D-Pad arrows.",
+      "Activating any cheat disables saving and Trophies/Achievements for that session."
+    ],
+    "body": "Rockstar redesigned cheat codes in GTA VI into a rewarding post-game sandbox progression system spanning Player, Combat, 21 Vehicle Spawns, Environment, and 16 retro Screen Filters like Golden Hour, Neon Jungle, and Videotape. Check our Cheats tab to track your unlocks and copy confirmed D-Pad sequences."
+  },
+  {
+    "id": "news_006",
+    "title": "100% Completion Roadmap: What 'A Long Road' Really Requires",
+    "category": "guide",
+    "date": "Nov 25, 2026",
+    "readTime": "3 min read",
+    "featured": false,
+    "tag": "PLATINUM GUIDE",
+    "summary": "Good news for trophy hunters: GTA VI has 0 permanently missable trophies, no online trophies, and forgiving partial thresholds for 100%.",
+    "bullets": [
+      "No Mission Gold Medals and no Online trophies are required for the 'Vice Got a Price!' Platinum.",
+      "Vehicle Compendium: Scan 200 out of 277 base model vehicles.",
+      "Wildlife Study: Study 100 out of 255 animals using your binoculars.",
+      "Challenges: Complete 70 out of 80 Progress Menu challenges.",
+      "Keep all Cheats disabled on your main save file to protect trophy unlocks."
+    ],
+    "body": "Earning the 'A Long Road' Gold Trophy (100G on Xbox) is a massive adventure across all five Leonida counties, yet Rockstar smartly avoided forcing 100% of every single animal or vehicle variant. Use our Map, Missions, and Trophies trackers to sweep everything cleanly in post-game free roam."
+  },
+  {
+    "id": "news_007",
+    "title": "GTA VI PC Version Status: Release Window & Official Word",
+    "category": "online",
+    "date": "Nov 27, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "PC STATUS",
+    "summary": "Rockstar Games has not yet announced an official PC release date, following the studio's traditional console-first launch strategy.",
+    "bullets": [
+      "Grand Theft Auto VI is currently available exclusively on PlayStation 5 and Xbox Series X|S.",
+      "Mirroring GTA V and Red Dead Redemption 2, Rockstar is focusing post-launch engineering on console patches and online rollout first.",
+      "Industry analysts point to a potential PC announcement window in 2027, though nothing is confirmed by Take-Two."
+    ],
+    "body": "PC players eager to experience Vice City with unlocked frame rates and native high-refresh support will need to stay patient. Rockstar has kept all official communications focused on PS5 and Xbox Series X|S updates while remaining silent on an official PC launch date."
+  },
+  {
+    "id": "news_008",
+    "title": "GTA Online Weekly Event & Post-Launch Transition (Through Dec 2)",
+    "category": "online",
+    "date": "Nov 26, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "ONLINE",
+    "summary": "Legacy GTA Online runs its final week of boosted Contact Mission payouts (2X GTA$/RP, 4X for GTA+) while players await news on GTA VI's online mode.",
+    "bullets": [
+      "2X GTA$ and RP (4X for GTA+ members) on select Contact Missions running through December 2, 2026.",
+      "GTA VI launched strictly as a single-player experience with zero online trophies tied to the base Platinum.",
+      "Players are watching Rockstar Newswire closely for the first official teaser of GTA VI's next-gen multiplayer rollout."
+    ],
+    "body": "While millions explore Leonida offline as Jason and Lucia, Los Santos continues ticking over with rotating bonus weeks. Separating GTA VI's multiplayer launch from day one has allowed Rockstar to ship rapid single-player stability patches like Update 01.002.002."
+  },
+  {
+    "id": "news_009",
+    "title": "When Does Character Switching Unlock? (Chapter 2 Milestone)",
+    "category": "guide",
+    "date": "Nov 21, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "TIPS",
+    "summary": "Wondering why you're locked to Jason in Chapter 1 and Lucia early in Chapter 2? Free swapping unlocks after completing 'Coffee Break'.",
+    "bullets": [
+      "Chapter 1 (Just Like Paradise) primarily follows Jason in the Leonida Keys while Lucia finishes her release.",
+      "Early Chapter 2 (Paradise Lost) puts Lucia in the driver's seat around Port Gellhorn while Jason recovers.",
+      "Complete 'Coffee Break' in Chapter 2 to unlock free real-time switching by holding Right on the D-Pad."
+    ],
+    "body": "Once 'Coffee Break' wraps up in Port Gellhorn, you can freely swap between Jason Duval and Lucia Caminos both in free roam and dynamically mid-heist during major scores like Hit Avery Pawn and The Cartel Heist."
+  },
+  {
+    "id": "news_010",
+    "title": "5 Essential Day-One Tips for Exploring Leonida",
+    "category": "guide",
+    "date": "Nov 20, 2026",
+    "readTime": "3 min read",
+    "featured": false,
+    "tag": "BEGINNER GUIDE",
+    "summary": "Master Focus Mode, trunk weapon storage, binoculars, and WAiNK check-ins from your very first hour in the Leonida Keys.",
+    "bullets": [
+      "Click L3 + R3 often: Focus Mode highlights water packages, collectibles, hidden clues, and enemies during combat.",
+      "Use your vehicle trunk: GTA VI limits carried longarms — store spare rifles, shotguns, and armor in your personal car's trunk.",
+      "Equip Binoculars early: Scanning wildlife and vehicles as you travel saves hours later for 100% completion.",
+      "WAiNK everywhere: Check in at landmarks early toward the 100-location 'You WAiNKer!' Silver trophy.",
+      "Don't skip Gambit Bay fishing: Beat Cal with a 2 lb+ Stoplight Parrotfish for an easy early Bronze trophy."
+    ],
+    "body": "Leonida rewards attentive players right from Chapter 1. Building good habits early — especially checking in with WAiNK at major landmarks and scanning wildlife with binoculars — makes both the campaign and your road to 100% completion far smoother."
   }
 ]
