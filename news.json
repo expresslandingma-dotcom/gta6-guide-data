@@ -1,55 +1,131 @@
 [
   {
-    "id": "news_001",
-    "title": "Update 01.002.002 Live Now: Full Patch Notes (PS5 & Xbox)xxx",
-    "category": "patch",
-    "date": "Nov 23, 2026",
+    "id": "live_grandtheftautovi",
+    "title": "Grand Theft Auto VI Is Really Weird",
+    "category": "news",
+    "date": "Nov 19, 2026",
     "readTime": "2 min read",
     "featured": true,
-    "tag": "PATCH 01.002.002",
-    "summary": "Rockstar rolls out a major stability hotfix (~603 MB on PS5, ~1.6 GB on Xbox Series X|S) fixing autosaves, stuck Wanted Levels, and progression phone calls.",
+    "tag": "BREAKING",
+    "summary": "Grand Theft Auto VI Is Really Weird. Reported by The Atlantic on Nov 19, 2026.",
     "bullets": [
-      "Resolved multiple general and miscellaneous game crashes across Leonida.",
-      "Fixed progression blockers where critical story phone calls failed to trigger.",
-      "Fixed an autosave bug where recent progress failed to record reliably.",
-      "Fixed a Wanted Level glitch that prevented stars from clearing after escaping police.",
-      "Fixed weather cycles occasionally locking on a single condition for extended periods.",
-      "Fixed the gym deadlift bar becoming unusable during workout sessions.",
-      "Fixed partner NPCs failing to hand over loot bags intended for Fence buyers."
+      "Source: The Atlantic",
+      "Published: Nov 19, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
     ],
-    "body": "Just four days after Grand Theft Auto VI's global midnight rollout, Rockstar Games has deployed Update 01.002.002 (Xbox Version 1.0.2.2) focused squarely on stability and campaign progression polish. Players experiencing missing mission phone calls or stalled autosaves are strongly advised to install the patch immediately before continuing Chapters 3 through 5."
+    "body": "Grand Theft Auto VI Is Really Weird\n\nLatest Grand Theft Auto VI coverage reported by The Atlantic (Nov 19, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
   },
   {
-    "id": "news_002",
-    "title": "GTA VI Shatters Records: $3.79B Day One & 50M+ Launch Week",
+    "id": "live_itrackeddownall6",
+    "title": "I Tracked Down All 60 Birds in GTA 6: A Birder’s Guide to Vice City’s Wildlife",
+    "category": "guide",
+    "date": "Nov 20, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "GUIDE",
+    "summary": "I Tracked Down All 60 Birds in GTA 6: A Birder’s Guide to Vice City’s Wildlife. Reported by National Audubon Society on Nov 20, 2026.",
+    "bullets": [
+      "Source: National Audubon Society",
+      "Published: Nov 20, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
+    ],
+    "body": "I Tracked Down All 60 Birds in GTA 6: A Birder’s Guide to Vice City’s Wildlife\n\nLatest Grand Theft Auto VI coverage reported by National Audubon Society (Nov 20, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
+  },
+  {
+    "id": "live_grandtheftautovi",
+    "title": "‘Grand Theft Auto VI’ is here. What to know about the characters, music and all the hype",
     "category": "news",
-    "date": "Nov 26, 2026",
-    "readTime": "3 min read",
+    "date": "Nov 18, 2026",
+    "readTime": "2 min read",
     "featured": false,
-    "tag": "MILESTONE",
-    "summary": "Take-Two Interactive and Sony confirm Grand Theft Auto VI is the biggest entertainment launch in history, surpassing 50 million units in its opening week.",
+    "tag": "NEWS",
+    "summary": "‘Grand Theft Auto VI’ is here. What to know about the characters, music and all the hype. Reported by AP News on Nov 18, 2026.",
     "bullets": [
-      "Generated an unprecedented $3.79 billion in day-one global revenue on November 19, 2026.",
-      "Surpassed 50 million units sold worldwide within its opening week across PS5 and Xbox Series X|S.",
-      "Sony confirmed over 39 million unique PS5 players logged 683 million combined hours between Nov 19 and Nov 22."
+      "Source: AP News",
+      "Published: Nov 18, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
     ],
-    "body": "Following a decade of anticipation, Grand Theft Auto VI has officially rewritten entertainment industry records. PlayStation 5 accounted for over 75% of initial launch-week sales, making Leonida the most-visited open world in gaming history within 96 hours of release."
+    "body": "‘Grand Theft Auto VI’ is here. What to know about the characters, music and all the hype\n\nLatest Grand Theft Auto VI coverage reported by AP News (Nov 18, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
   },
   {
-    "id": "news_003",
-    "title": "Why GTA VI Runs Locked at 30 FPS on PS5 Pro & Xbox Series X|S",
+    "id": "live_grandtheftautovi",
+    "title": "Grand Theft Auto VI : The Ars Technica review",
     "category": "tech",
-    "date": "Nov 22, 2026",
-    "readTime": "3 min read",
+    "date": "Nov 18, 2026",
+    "readTime": "2 min read",
     "featured": false,
-    "tag": "TECH ANALYSIS",
-    "summary": "Rockstar explains why console hardware prioritizes full ray-traced lighting and dense world simulation over a 60 FPS performance mode.",
+    "tag": "TECH",
+    "summary": "Grand Theft Auto VI : The Ars Technica review. Reported by Ars Technica on Nov 18, 2026.",
     "bullets": [
-      "All consoles — PS5, PS5 Pro, Xbox Series X, and Series S — target a locked 30 FPS cap.",
-      "PS5 Pro leverages its upgraded GPU and Sony's PSSR upscaling for sharper image clarity and richer ray-traced shadows & reflections.",
-      "Rockstar Technology Production Director Marc Chambers cited CPU simulation bottlenecks from dense NPC AI, traffic physics, and real-time global illumination."
+      "Source: Ars Technica",
+      "Published: Nov 18, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
     ],
-    "body": "While PS5 Pro owners enjoy noticeably cleaner image reconstruction through PSSR and enhanced ray-traced reflections along Vice Beach, Rockstar confirmed the shared console CPU architecture keeps the underlying world simulation locked at a rock-steady 30 FPS across every current-gen platform."
+    "body": "Grand Theft Auto VI : The Ars Technica review\n\nLatest Grand Theft Auto VI coverage reported by Ars Technica (Nov 18, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
+  },
+  {
+    "id": "live_grandtheftautovi",
+    "title": "Grand Theft Auto VI review – gaming’s most depraved world is now also its greatest love story",
+    "category": "news",
+    "date": "Nov 18, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "NEWS",
+    "summary": "Grand Theft Auto VI review – gaming’s most depraved world is now also its greatest love story. Reported by The Guardian on Nov 18, 2026.",
+    "bullets": [
+      "Source: The Guardian",
+      "Published: Nov 18, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
+    ],
+    "body": "Grand Theft Auto VI review – gaming’s most depraved world is now also its greatest love story\n\nLatest Grand Theft Auto VI coverage reported by The Guardian (Nov 18, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
+  },
+  {
+    "id": "live_grandtheftautovi",
+    "title": "Grand Theft Auto VI is a grounded love story, a gonzo crime thriller and a gaming triumph",
+    "category": "news",
+    "date": "Nov 18, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "NEWS",
+    "summary": "Grand Theft Auto VI is a grounded love story, a gonzo crime thriller and a gaming triumph. Reported by NPR on Nov 18, 2026.",
+    "bullets": [
+      "Source: NPR",
+      "Published: Nov 18, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
+    ],
+    "body": "Grand Theft Auto VI is a grounded love story, a gonzo crime thriller and a gaming triumph\n\nLatest Grand Theft Auto VI coverage reported by NPR (Nov 18, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
+  },
+  {
+    "id": "live_theworldprepares",
+    "title": "The World Prepares for Grand Theft Auto VI, an Outlaw Blockbuster",
+    "category": "news",
+    "date": "Nov 18, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "NEWS",
+    "summary": "The World Prepares for Grand Theft Auto VI, an Outlaw Blockbuster. Reported by The New York Times on Nov 18, 2026.",
+    "bullets": [
+      "Source: The New York Times",
+      "Published: Nov 18, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
+    ],
+    "body": "The World Prepares for Grand Theft Auto VI, an Outlaw Blockbuster\n\nLatest Grand Theft Auto VI coverage reported by The New York Times (Nov 18, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
+  },
+  {
+    "id": "live_grandtheftautovi",
+    "title": "“Grand Theft Auto VI” may mark the end of an era in gaming",
+    "category": "news",
+    "date": "Nov 18, 2026",
+    "readTime": "2 min read",
+    "featured": false,
+    "tag": "NEWS",
+    "summary": "“Grand Theft Auto VI” may mark the end of an era in gaming. Reported by The Economist on Nov 18, 2026.",
+    "bullets": [
+      "Source: The Economist",
+      "Published: Nov 18, 2026",
+      "Automatically synced live to your Leonida Companion news feed."
+    ],
+    "body": "“Grand Theft Auto VI” may mark the end of an era in gaming\n\nLatest Grand Theft Auto VI coverage reported by The Economist (Nov 18, 2026). Check back regularly as our live feed updates automatically every 6 hours with the newest patches, Rockstar announcements, tips, and community discoveries across Leonida."
   },
   {
     "id": "news_004",
@@ -101,38 +177,6 @@
       "Keep all Cheats disabled on your main save file to protect trophy unlocks."
     ],
     "body": "Earning the 'A Long Road' Gold Trophy (100G on Xbox) is a massive adventure across all five Leonida counties, yet Rockstar smartly avoided forcing 100% of every single animal or vehicle variant. Use our Map, Missions, and Trophies trackers to sweep everything cleanly in post-game free roam."
-  },
-  {
-    "id": "news_007",
-    "title": "GTA VI PC Version Status: Release Window & Official Word",
-    "category": "online",
-    "date": "Nov 27, 2026",
-    "readTime": "2 min read",
-    "featured": false,
-    "tag": "PC STATUS",
-    "summary": "Rockstar Games has not yet announced an official PC release date, following the studio's traditional console-first launch strategy.",
-    "bullets": [
-      "Grand Theft Auto VI is currently available exclusively on PlayStation 5 and Xbox Series X|S.",
-      "Mirroring GTA V and Red Dead Redemption 2, Rockstar is focusing post-launch engineering on console patches and online rollout first.",
-      "Industry analysts point to a potential PC announcement window in 2027, though nothing is confirmed by Take-Two."
-    ],
-    "body": "PC players eager to experience Vice City with unlocked frame rates and native high-refresh support will need to stay patient. Rockstar has kept all official communications focused on PS5 and Xbox Series X|S updates while remaining silent on an official PC launch date."
-  },
-  {
-    "id": "news_008",
-    "title": "GTA Online Weekly Event & Post-Launch Transition (Through Dec 2)",
-    "category": "online",
-    "date": "Nov 26, 2026",
-    "readTime": "2 min read",
-    "featured": false,
-    "tag": "ONLINE",
-    "summary": "Legacy GTA Online runs its final week of boosted Contact Mission payouts (2X GTA$/RP, 4X for GTA+) while players await news on GTA VI's online mode.",
-    "bullets": [
-      "2X GTA$ and RP (4X for GTA+ members) on select Contact Missions running through December 2, 2026.",
-      "GTA VI launched strictly as a single-player experience with zero online trophies tied to the base Platinum.",
-      "Players are watching Rockstar Newswire closely for the first official teaser of GTA VI's next-gen multiplayer rollout."
-    ],
-    "body": "While millions explore Leonida offline as Jason and Lucia, Los Santos continues ticking over with rotating bonus weeks. Separating GTA VI's multiplayer launch from day one has allowed Rockstar to ship rapid single-player stability patches like Update 01.002.002."
   },
   {
     "id": "news_009",
