@@ -2,7 +2,7 @@ name: Auto Update GTA 6 News
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # يعمل تلقائياً كل 6 ساعات
+    - cron: '23 */6 * * *'
   workflow_dispatch:       # زر يدوي للتجربة الفورية في أي وقت
 
 permissions:
