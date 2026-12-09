@@ -3,7 +3,7 @@ name: Auto Update GTA 6 News
 on:
   schedule:
     - cron: '23 */6 * * *'
-  workflow_dispatch:       # زر يدوي للتجربة الفورية في أي وقت
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,12 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Fetch latest GTA 6 news
         run: node scripts/fetch_news.mjs
